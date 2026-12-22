@@ -1,0 +1,7 @@
+{
+  "name": "static-host",
+  "private": true,
+  "scripts": {
+    "start": "bun run server.ts"
+  }
+}
